@@ -4,7 +4,7 @@
     "name": "Spain - City from ZIP",
     "summary": "Spanish localities with postal code and region, filled in from the postal code",
     "version": "20.0.1.0.1",
-    "author": "Terrabit",
+    "author": "Terrabit, Dorin Hongu",
     "website": "https://www.terrabit.ro",
     "category": "Localization",
     "countries": ["es"],
